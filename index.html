@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday Richa</title>
+  <meta name="description" content="A 3D birthday celebration for Richa, born 28 November 1997.">
+  <meta name="theme-color" content="#0b0716">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- ============ INTRO / GIFT ============ -->
+  <div id="intro" class="intro" aria-live="polite">
+    <div class="intro-glow"></div>
+    <div class="intro-inner">
+      <div class="gift-stage" id="giftStage" role="button" tabindex="0" aria-label="Open your birthday surprise">
+        <span class="gift-fallback" aria-hidden="true">🎁</span>
+      </div>
+      <p class="intro-kicker">Something special is waiting for</p>
+      <h2 class="intro-name">Richa</h2>
+      <button class="btn btn-gold" id="openBtn">Tap to open your gift ✨</button>
+      <p class="intro-note">Best with sound on 🔊</p>
+    </div>
+  </div>
+
+  <!-- ============ 3D BACKGROUND ============ -->
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <a href="#hero" class="monogram">R<span>·</span>29</a>
+    <nav class="nav-links">
+      <a href="#moments">Moments</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#cake">Cake</a>
+      <a href="#letter">Letter</a>
+    </nav>
+    <button class="music-btn" id="musicBtn" aria-label="Toggle music">
+      <span class="bars"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="hero-content" id="heroContent">
+        <p class="eyebrow reveal">28 November · the day the world got brighter</p>
+        <h1 class="hero-title">
+          <span class="ht-line reveal">Happy Birthday</span>
+          <span class="ht-name reveal" data-text="Richa">Richa</span>
+        </h1>
+        <div class="hero-meta reveal">
+          <div class="age-orb">
+            <span class="age-num" id="ageNum">29</span>
+            <span class="age-sfx" id="ageSfx">th</span>
+          </div>
+          <p class="hero-sub">Twenty-nine years of laughter, kindness and a light all your own.<br>Here's to you, today and always.</p>
+        </div>
+        <a href="#moments" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section id="moments" class="section">
+      <div class="section-head reveal">
+        <span class="tag">Since 28 · 11 · 1997</span>
+        <h2>Every moment, <em>counted</em></h2>
+        <p>How long the world has been lucky to have you, ticking live.</p>
+      </div>
+      <div class="stats">
+        <div class="stat glass tilt reveal"><b id="sYears">0</b><span>Years</span></div>
+        <div class="stat glass tilt reveal"><b id="sMonths">0</b><span>Months</span></div>
+        <div class="stat glass tilt reveal"><b id="sDays">0</b><span>Days</span></div>
+        <div class="stat glass tilt reveal"><b id="sHours">0</b><span>Hours</span></div>
+        <div class="stat glass tilt reveal"><b id="sMins">0</b><span>Minutes</span></div>
+        <div class="stat glass tilt reveal"><b id="sSecs">0</b><span>Seconds</span></div>
+      </div>
+      <div class="countdown glass reveal" id="countdown"></div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section">
+      <div class="section-head reveal">
+        <span class="tag">Swipe or drag to spin</span>
+        <h2>A carousel of <em>joy</em></h2>
+        <p>Cake, balloons, flowers and sparkle. Everything a birthday queen deserves.</p>
+      </div>
+      <div class="carousel-scene reveal" id="carouselScene">
+        <div class="carousel" id="carousel">
+          <figure><img src="images/cake-rainbow.jpg" alt="Rainbow layer cake with sprinkles" loading="lazy"><figcaption>Sweetest day</figcaption></figure>
+          <figure><img src="images/balloons-hand.jpg" alt="Bunch of colourful balloons" loading="lazy"><figcaption>Up, up &amp; away</figcaption></figure>
+          <figure><img src="images/bouquet.jpg" alt="Bouquet of roses and flowers" loading="lazy"><figcaption>Blooming at 29</figcaption></figure>
+          <figure><img src="images/confetti.jpg" alt="Confetti falling on teal background" loading="lazy"><figcaption>Confetti rain</figcaption></figure>
+          <figure><img src="images/celebration.jpg" alt="Friends raising a toast at a party" loading="lazy"><figcaption>Cheers to you</figcaption></figure>
+          <figure><img src="images/cake-floral.jpg" alt="Tiered white cake with pink roses" loading="lazy"><figcaption>Pure elegance</figcaption></figure>
+          <figure><img src="images/gift.jpg" alt="Pink gift box with gold ribbon" loading="lazy"><figcaption>Wrapped with love</figcaption></figure>
+          <figure><img src="images/balloons-ceiling.jpg" alt="Balloons floating at the ceiling" loading="lazy"><figcaption>Sky full of wishes</figcaption></figure>
+          <figure><img src="images/happy-birthday.jpg" alt="Happy Birthday written on a dessert plate" loading="lazy"><figcaption>Happy Birthday!</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3D CAKE ============ -->
+    <section id="cake" class="section">
+      <div class="section-head reveal">
+        <span class="tag">29 candles, one wish</span>
+        <h2>Close your eyes &amp; <em>make a wish</em></h2>
+        <p>Drag to turn the cake, then blow out the candles.</p>
+      </div>
+      <div class="cake-wrap reveal">
+        <div class="cake-stage" id="cakeStage"></div>
+        <div class="cake-ui">
+          <button class="btn btn-gold" id="blowBtn">Blow the candles 🌬️</button>
+          <p class="wish-msg" id="wishMsg">Your wish is on its way to the stars ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LETTER (3D FLIP) ============ -->
+    <section id="letter" class="section">
+      <div class="section-head reveal">
+        <span class="tag">Sealed with love</span>
+        <h2>A little <em>letter</em> for you</h2>
+      </div>
+      <div class="flip reveal" id="flipCard" role="button" tabindex="0" aria-label="Open the letter">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="seal">R</div>
+            <p class="ff-title">To Richa</p>
+            <p class="ff-hint">Tap to break the seal</p>
+          </div>
+          <div class="flip-face flip-back">
+            <p class="letter-line">Dear Richa,</p>
+            <p class="letter-line">Happy 29th birthday! Twenty-nine looks beautiful on you. Here’s to everything that makes you, you: your laugh that fills a room, the kindness you give without counting, and the way you make ordinary days feel special.</p>
+            <p class="letter-line">This year I hope you get bold dreams that come true, quiet mornings that feel like home, adventures that become your favourite stories, and people who love you as much as you deserve.</p>
+            <p class="letter-line">Keep shining exactly the way you do. The world is brighter because you're in it.</p>
+            <p class="letter-line sign">With all my love,<br><span>always ♥</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WISHES ============ -->
+    <section id="wishes" class="section">
+      <div class="section-head reveal">
+        <span class="tag">For the year ahead</span>
+        <h2>Wishes for your <em>29th</em></h2>
+      </div>
+      <div class="wish-grid">
+        <article class="wish-card tilt reveal" style="--img:url('images/bouquet.jpg')">
+          <div class="wc-body"><span class="wc-icon">🌸</span><h3>Endless Laughter</h3><p>Days full of the kind of laughter that makes your cheeks hurt.</p></div>
+        </article>
+        <article class="wish-card tilt reveal" style="--img:url('images/balloons-ceiling.jpg')">
+          <div class="wc-body"><span class="wc-icon">🚀</span><h3>Big Dreams</h3><p>Every goal you set this year, met and then beaten.</p></div>
+        </article>
+        <article class="wish-card tilt reveal" style="--img:url('images/celebration.jpg')">
+          <div class="wc-body"><span class="wc-icon">💫</span><h3>Beautiful People</h3><p>Friends who feel like family, and family who feel like friends.</p></div>
+        </article>
+        <article class="wish-card tilt reveal" style="--img:url('images/gift.jpg')">
+          <div class="wc-body"><span class="wc-icon">💖</span><h3>Love &amp; Light</h3><p>Good health, a peaceful heart, and joy in the little things.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FINALE ============ -->
+    <section class="finale">
+      <h2 class="finale-title reveal">Happy Birthday, <span>Richa</span></h2>
+      <p class="reveal">28 · 11 · 1997 &nbsp;→&nbsp; forever amazing</p>
+      <button class="btn btn-gold reveal" id="celebrateBtn">Celebrate again 🎉</button>
+    </section>
+  </main>
+
+  <footer class="footer">Made with love for Richa · 28 November</footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""><button aria-label="Close">×</button></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="js/gift3d.js"></script>
+  <script src="js/bg3d.js"></script>
+  <script src="js/cake3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
